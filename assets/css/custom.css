@@ -1,0 +1,361 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #f5c86a;
+  font-size: 3rem;
+}
+
+h2 {
+  color: #8fe3d2;
+  font-size: 2.3rem;
+}
+
+h3 {
+  color: #b7d9f2;
+  font-size: 1.75rem;
+}
+
+h4 {
+  color: #e6c6ed;
+  font-size: 1.5rem;
+}
+
+h5 {
+  color: #f0d7a1;
+  font-size: 1.25rem;
+}
+
+h6 {
+  color: #a9c7d2;
+  font-size: 1rem;
+  text-transform: uppercase;
+}
+
+p {
+  color: #d2e0e5;
+  line-height: 1.7;
+}
+
+.hero .hero-content h1 .highlight {
+  display: block;
+  white-space: nowrap;
+}
+
+.hero .hero-content h1 .highlight::after {
+  display: none;
+}
+
+a {
+  color: #8fe3d2;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #f5c86a;
+}
+
+.navmenu>ul>li>a:before {
+  display: none;
+}
+
+.navmenu .active,
+.navmenu a:hover {
+  color: #8fe3d2;
+  background: #273b43;
+}
+
+.hero .hero-actions .btn.btn-primary {
+  border-color: #f5c86a;
+  background: #f5c86a;
+  color: #101a20;
+}
+
+.hero .hero-actions .btn.btn-primary:hover {
+  border-color: #8fe3d2;
+  background: #8fe3d2;
+  color: #101a20;
+}
+
+
+
+.hero .hero-actions .btn.btn-outline {
+  background: transparent;
+  border-color: #8fe3d2;
+  color: #8fe3d2;
+}
+
+.hero .hero-actions .btn.btn-outline:hover {
+  background: #8fe3d2;
+  color: #101a20;
+}
+
+.hero .hero-actions .btn,
+.about .intro-content .cta-group .btn-ghost,
+.about .intro-content .cta-group .link-underline {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.about .intro-content .cta-group .btn-ghost,
+.about .intro-content .cta-group .link-underline {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  padding: 12px 24px;
+  border: 2px solid #8fe3d2;
+  border-radius: 25px;
+  transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+}
+
+.about .intro-content .cta-group .btn-ghost {
+  border-color: #f5c86a;
+  background: #f5c86a;
+  color: #101a20;
+}
+
+.about .intro-content .cta-group .link-underline {
+  background: transparent;
+  color: #8fe3d2;
+}
+
+
+.about .intro-content .cta-group .btn-ghost:hover,
+.about .intro-content .cta-group .btn-ghost:focus,
+.about .intro-content .cta-group .link-underline:hover,
+.about .intro-content .cta-group .link-underline:focus {
+  border-color: #8fe3d2;
+  background: #8fe3d2;
+  color: #101a20;
+  text-decoration: none;
+  transform: translateY(-2px);
+}
+
+.about.section,
+.resume.section,
+.portfolio.section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.about .skill-item,
+.resume .resume-item article,
+.portfolio .portfolio-card {
+  padding: 20px;
+  border: 1px solid #55717b;
+  border-radius: 10px;
+  background: #17272d;
+  box-shadow: 0 4px 10px #00000040;
+}
+
+.portfolio .portfolio-card {
+  padding: 0;
+  margin-bottom: 24px;
+}
+
+.skills .progress,
+.resume .progress {
+  height: 12px;
+  border-radius: 10px;
+  background: #273b43;
+}
+
+.skills .progress-bar,
+.resume .progress-bar {
+  border-radius: 10px;
+  background: linear-gradient(90deg,  #f5c86a,#8fe3d2);
+}
+
+.scroll-top {
+  width: 48px;
+  height: 48px;
+  right: 20px;
+  border: 2px solid #f5c86a;
+  border-radius: 10px;
+  background: #17333a;
+  box-shadow: 0 4px 10px #00000040;
+}
+
+.scroll-top i {
+  color: #f5c86a;
+}
+
+.scroll-top:hover {
+  background: #24534f;
+}
+
+.resume .resume-item article ul,
+.resume .resume-item article ol {
+  padding-left: 28px;
+}
+
+.resume .resume-item article li {
+  margin: 8px 0;
+  color: #d2e0e5;
+}
+
+.resume .resume-item article ul > li::marker {
+  color: #8fe3d2;
+}
+
+.resume .resume-item article ol > li::marker {
+  color: #f5c86a;
+  font-weight: bold;
+}
+
+.resume .resume-item article li > ul,
+.resume .resume-item article li > ol {
+  margin-top: 8px;
+  padding-left: 24px;
+  border-left: 2px solid #55717b;
+}
+
+.resume .resume-item article li > ul > li::marker {
+  color: #f5c86a;
+}
+
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #d2e0e5;
+}
+
+main th,
+main td {
+  padding: 12px;
+  border: 1px solid #55717b;
+  text-align: center;
+}
+
+main thead {
+  background: #24534f;
+  color: #ffffff;
+}
+
+main tbody tr:nth-child(even) {
+  background: #17272d;
+}
+
+main tbody tr:hover {
+  background: #273b43;
+}
+
+/* papildoma uzduotis */
+
+.services .service-process > li::marker {
+  color: #8fe3d2;
+  font-weight: bold;
+}
+
+.resume .resume-item article ul,
+.resume .resume-item article ol {
+  padding-left: 0;
+  list-style: none;
+}
+
+.resume .resume-item article ul > li,
+.resume .resume-item article ol > li {
+  position: relative;
+  padding-left: 28px;
+}
+
+.resume .resume-item article ul > li::before {
+  content: "";
+  position: absolute;
+  top: 0.65em;
+  left: 6px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #8fe3d2;
+}
+
+.resume .resume-item article ol {
+  counter-reset: item-number;
+}
+
+.resume .resume-item article ol > li {
+  counter-increment: item-number;
+}
+
+.resume .resume-item article ol > li::before {
+  content: counter(item-number);
+  position: absolute;
+  left: 0;
+  color: #8fe3d2;
+  font-weight: bold;
+}
+
+.resume .resume-item article li > ul,
+.resume .resume-item article li > ol {
+  margin: 8px 0;
+  padding-left: 18px;
+  border-left: 2px solid #55717b;
+}
+
+.resume .resume-item article li > ul > li::before {
+  width: 7px;
+  height: 7px;
+  background: #f5c86a;
+}
+
+.resume .resume-item article li > ol {
+  counter-reset: nested-item-number;
+}
+
+.resume .resume-item article li > ol > li {
+  counter-increment: nested-item-number;
+}
+
+.resume .resume-item article li > ol > li::before {
+  content: counter(nested-item-number, lower-alpha) ".";
+  color: #8fe3d2;
+}
+
+main table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #d2e0e5;
+}
+
+main table th,
+main table td {
+  padding: 12px;
+  border: 1px solid #55717b;
+  text-align: center;
+  vertical-align: middle;
+}
+
+main table thead {
+  background: #24534f;
+  color: #ffffff;
+}
+
+main table tbody tr:nth-child(even) {
+  background: #17272d;
+}
+
+main table tbody tr:hover {
+  background: #273b43;
+}
+
+.service-media video,
+.service-media audio,
+.service-media iframe {
+  max-width: 100%;
+}
+
+.service-media video,
+.service-media iframe {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+}
+
+.service-media video,
+.service-media iframe {
+  border: 0;
+  border-radius: 10px;
+}
