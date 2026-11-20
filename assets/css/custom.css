@@ -359,3 +359,242 @@ main table tbody tr:hover {
   border: 0;
   border-radius: 10px;
 }
+
+/* Kompetenciju progreso modulis */
+.skills-progress {
+  padding-top: 20px;
+}
+
+.progress-summary,
+.progress-stats,
+.skill-kanban {
+  display: grid;
+  gap: 16px;
+}
+
+.progress-summary {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 18px;
+}
+
+.summary-card,
+.stat-card,
+.skill-card,
+.level-progress {
+  background: #ffffff;
+  border: 1px solid #dfe8ea;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(36, 83, 79, 0.08);
+}
+
+.summary-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  color: #122b31;
+}
+
+.summary-card i {
+  color: #24534f;
+  font-size: 28px;
+}
+
+.summary-card span,
+.summary-card strong {
+  display: block;
+}
+
+.summary-card strong {
+  margin-top: 4px;
+}
+
+.level-progress {
+  padding: 16px;
+  margin-bottom: 18px;
+}
+
+.level-progress-heading {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #31484e;
+}
+
+.level-progress-track {
+  height: 12px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #e8eef0;
+}
+
+.level-progress-fill {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, #24534f, #8fe3d2);
+  border-radius: inherit;
+}
+
+.progress-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 18px;
+}
+
+.stat-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 10px;
+  padding: 14px;
+  color: #31484e;
+}
+
+.stat-card i {
+  grid-row: 1 / 3;
+  color: #24534f;
+  font-size: 22px;
+}
+
+.stat-card strong,
+.stat-card span {
+  display: block;
+}
+
+.skill-kanban {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: start;
+}
+
+.kanban-column {
+  min-width: 0;
+  padding: 12px;
+  border-radius: 12px;
+  background: #eef3f4;
+}
+
+.kanban-column h3 {
+  margin: 0 0 12px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #7b959b;
+  font-size: 16px;
+}
+
+.kanban-column.learning h3 {
+  border-color: #4b91b3;
+}
+
+.kanban-column.completed h3 {
+  border-color: #65b981;
+}
+
+.skill-card {
+  position: relative;
+  margin-bottom: 10px;
+  padding: 14px;
+  color: #24393e;
+}
+
+.skill-card:last-child {
+  margin-bottom: 0;
+}
+
+.skill-card h4 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+.skill-card p {
+  margin: 0;
+  color: #71858a;
+  font-size: 13px;
+}
+
+.skill-card .xp {
+  display: block;
+  margin-top: 10px;
+  color: #24534f;
+  font-size: 12px;
+}
+
+.status {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.planned-status {
+  background: #f1e7cc;
+  color: #80651d;
+}
+
+.learning-status {
+  background: #d8ecf5;
+  color: #28779a;
+}
+
+.completed-status {
+  background: #d9efdf;
+  color: #277447;
+}
+
+@media (max-width: 991px) {
+  .progress-summary,
+  .progress-stats,
+  .skill-kanban {
+    grid-template-columns: 1fr;
+  }
+}
+
+.services-page .main {
+  background: linear-gradient(-45deg, #24534f, #4d7a78, #8fe3d2, #d4eee9);
+  background-size: 300% 300%;
+  animation: services-gradient 12s ease infinite;
+}
+
+@keyframes services-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.about-page .profile-figure {
+  position: relative;
+}
+
+.css-shape {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.shape-circle {
+  width: 42px;
+  height: 42px;
+  left: 4%;
+  top: 125px;
+  border-radius: 50%;
+  background: #8fe3d2;
+  box-shadow: 0 8px 20px rgba(36, 83, 79, 0.25);
+  animation: shape-float 4s ease-in-out infinite;
+}
+
+.shape-diamond {
+  width: 34px;
+  height: 34px;
+  right: 4%;
+  top: 180px;
+  border: 5px solid #f5c86a;
+  transform: rotate(45deg);
+  animation: shape-spin 8s linear infinite;
+}
+
+@keyframes shape-float {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-18px) scale(1.12); }
+}
+
+@keyframes shape-spin {
+  from { transform: rotate(45deg); }
+  to { transform: rotate(405deg); }
+}
