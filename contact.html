@@ -5,7 +5,7 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
   <title>Mano CV</title>
-  <meta name="description" content="">
+  <meta name="description" content="Susisiekite su Titu Šideika dėl elektronikos projektavimo ir įterptinių sistemų.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -42,10 +42,9 @@
   <header id="header" class="header d-flex align-items-center light-background sticky-top">
     <div class="container position-relative d-flex align-items-center justify-content-between">
 
-      <!-- <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
-      <img src="assets/img/logo.webp" alt="Titų Šideikos CV svetainės logotipas">
-      <h1 class="sitename">FolioOne</h1> 
-    </a> -->
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <span class="sitename">Titas Šideika</span>
+      </a>
 
       <nav id="navmenu" class="navmenu">
         <ul>
@@ -60,13 +59,6 @@
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
 
-      <div class="header-social-links">
-        <a href="#" class="twitter"><i class="bi bi-twitter-x"></i></a>
-        <a href="#" class="facebook"><i class="bi bi-facebook"></i></a>
-        <a href="#" class="instagram"><i class="bi bi-instagram"></i></a>
-        <a href="#" class="linkedin"><i class="bi bi-linkedin"></i></a>
-      </div>
-
     </div>
   </header>
 
@@ -77,7 +69,7 @@
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
+        <h2>Kontaktai</h2>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -85,39 +77,36 @@
         <div class="row g-4 g-lg-5">
           <div class="col-lg-5">
             <div class="info-box" data-aos="fade-up" data-aos-delay="200">
-              <h3>Contact Info</h3>
-              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+              <h3>Susisiekime</h3>
+              <p>Jei domina elektronikos projektavimas, įterptinės sistemos ar įrangos diagnostika, parašykite naudodami kontaktinę formą.</p>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="300">
                 <div class="icon-box">
-                  <i class="bi bi-geo-alt"></i>
+                  <i class="bi bi-cpu"></i>
                 </div>
                 <div class="content">
-                  <h4>Our Location</h4>
-                  <p>A108 Adam Street</p>
-                  <p>New York, NY 535022</p>
+                  <h4>PCB projektavimas</h4>
+                  <p>Schemos, komponentų išdėstymas ir plokščių projektavimas.</p>
                 </div>
               </div>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="400">
                 <div class="icon-box">
-                  <i class="bi bi-telephone"></i>
+                  <i class="bi bi-code-slash"></i>
                 </div>
                 <div class="content">
-                  <h4>Phone Number</h4>
-                  <p>+1 5589 55488 55</p>
-                  <p>+1 6678 254445 41</p>
+                  <h4>Įterptinės sistemos</h4>
+                  <p>Mikrovaldiklių programavimas ir prototipų testavimas.</p>
                 </div>
               </div>
 
               <div class="info-item" data-aos="fade-up" data-aos-delay="500">
                 <div class="icon-box">
-                  <i class="bi bi-envelope"></i>
+                  <i class="bi bi-tools"></i>
                 </div>
                 <div class="content">
-                  <h4>Email Address</h4>
-                  <p>info@example.com</p>
-                  <p>contact@example.com</p>
+                  <h4>Elektronikos diagnostika</h4>
+                  <p>Gedimų paieška, komponentų ir signalų patikra.</p>
                 </div>
               </div>
             </div>
@@ -125,38 +114,75 @@
 
           <div class="col-lg-7">
             <div class="contact-form" data-aos="fade-up" data-aos-delay="300">
-              <h3>Get In Touch</h3>
-              <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vestibulum ante ipsum primis.</p>
+              <h3>Parašykite žinutę</h3>
+              <p>Užpildykite formą ir nurodykite, kuo galiu padėti.</p>
+              <p class="form-notice">Forma skirta įvedimo ir validavimo demonstracijai. Duomenys parodomi žemiau, bet nėra siunčiami į serverį.</p>
 
-              <form action="forms/contact.php" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+              <form id="contact-form" class="contact-form-fields" novalidate data-aos="fade-up" data-aos-delay="200">
                 <div class="row gy-4">
 
-                  <div class="col-md-6">
-                    <input type="text" name="name" class="form-control" placeholder="Your Name" required="">
+                  <div class="col-md-6 form-field">
+                    <label for="first-name">Vardas</label>
+                    <input id="first-name" type="text" name="firstName" class="form-control" placeholder="Įveskite vardą" autocomplete="given-name" aria-describedby="first-name-error" data-validate="name" required>
+                    <span class="form-error" id="first-name-error"></span>
                   </div>
 
-                  <div class="col-md-6 ">
-                    <input type="email" class="form-control" name="email" placeholder="Your Email" required="">
+                  <div class="col-md-6 form-field">
+                    <label for="last-name">Pavardė</label>
+                    <input id="last-name" type="text" name="lastName" class="form-control" placeholder="Įveskite pavardę" autocomplete="family-name" aria-describedby="last-name-error" data-validate="name" required>
+                    <span class="form-error" id="last-name-error"></span>
                   </div>
 
-                  <div class="col-12">
-                    <input type="text" class="form-control" name="subject" placeholder="Subject" required="">
+                  <div class="col-md-6 form-field">
+                    <label for="email">El. paštas</label>
+                    <input id="email" type="email" class="form-control" name="email" placeholder="vardas@pastas.lt" autocomplete="email" aria-describedby="email-error" data-validate="email" required>
+                    <span class="form-error" id="email-error"></span>
                   </div>
 
-                  <div class="col-12">
-                    <textarea class="form-control" name="message" rows="6" placeholder="Message" required=""></textarea>
+                  <div class="col-md-6 form-field">
+                    <label for="phone">Telefono numeris</label>
+                    <input id="phone" type="tel" class="form-control" name="phone" placeholder="+370 6xx xxxxx" autocomplete="tel" inputmode="numeric" maxlength="14" aria-describedby="phone-hint phone-error" data-validate="phone" required>
+                    <small class="form-hint" id="phone-hint">Įveskite 8 numerio skaitmenis, pavyzdžiui, 61234567.</small>
+                    <span class="form-error" id="phone-error"></span>
                   </div>
 
-                  <div class="col-12 text-center">
-                    <div class="loading">Loading</div>
-                    <div class="error-message"></div>
-                    <div class="sent-message">Your message has been sent. Thank you!</div>
+                  <div class="col-12 form-field">
+                    <label for="address">Adresas</label>
+                    <input id="address" type="text" class="form-control" name="address" placeholder="Gatvė, namo numeris, miestas" autocomplete="street-address" aria-describedby="address-error" data-validate="required" required>
+                    <span class="form-error" id="address-error"></span>
+                  </div>
 
-                    <button type="submit" class="btn">Send Message</button>
+                  <div class="col-md-4 form-field">
+                    <label for="rating-design">Kaip vertinate svetainės dizainą? (1–10)</label>
+                    <input id="rating-design" type="number" class="form-control" name="ratingDesign" min="1" max="10" step="1" inputmode="numeric" aria-describedby="rating-design-error" data-validate="rating" required>
+                    <span class="form-error" id="rating-design-error"></span>
+                  </div>
+
+                  <div class="col-md-4 form-field">
+                    <label for="rating-content">Kaip vertinate turinio aiškumą? (1–10)</label>
+                    <input id="rating-content" type="number" class="form-control" name="ratingContent" min="1" max="10" step="1" inputmode="numeric" aria-describedby="rating-content-error" data-validate="rating" required>
+                    <span class="form-error" id="rating-content-error"></span>
+                  </div>
+
+                  <div class="col-md-4 form-field">
+                    <label for="rating-usability">Kaip vertinate naudojimo patogumą? (1–10)</label>
+                    <input id="rating-usability" type="number" class="form-control" name="ratingUsability" min="1" max="10" step="1" inputmode="numeric" aria-describedby="rating-usability-error" data-validate="rating" required>
+                    <span class="form-error" id="rating-usability-error"></span>
+                  </div>
+
+                  <div class="col-12 text-center form-actions">
+                    <button id="submit-contact-form" type="submit" class="btn" disabled>Siųsti</button>
+                    <button type="reset" class="btn btn-reset">Išvalyti</button>
                   </div>
 
                 </div>
               </form>
+
+              <section id="form-results" class="form-results" aria-live="polite" hidden>
+                <h4>Įvestų duomenų suvestinė</h4>
+                <dl id="form-results-list"></dl>
+                <p id="rating-average"></p>
+              </section>
 
             </div>
           </div>
@@ -173,20 +199,14 @@
 
     <div class="container">
       <div class="copyright text-center ">
-        <p>© <span>Copyright</span> <strong class="px-1 sitename">FolioOne</strong> <span>All Rights Reserved<br></span></p>
-      </div>
-      <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+        <p>© 2026 <strong class="px-1 sitename">Titas Šideika</strong> <span>Visos teisės saugomos.</span></p>
       </div>
       <div class="credits">
         <!-- All the links in the footer should remain intact. -->
         <!-- You can delete the links only if you've purchased the pro version. -->
         <!-- Licensing information: https://bootstrapmade.com/license/ -->
         <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
-        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
+        Šablonas: <a href="https://bootstrapmade.com/">BootstrapMade</a> | <a href="https://bootstrapmade.com/tools/">DevTools</a>
       </div>
     </div>
 
@@ -200,7 +220,6 @@
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/typed.js/typed.umd.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
@@ -212,6 +231,7 @@
 
   <!-- Main JS File -->
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/custom.js"></script>
 
 </body>
 
